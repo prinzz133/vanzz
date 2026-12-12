@@ -1,1 +1,14 @@
 
+{
+  "users": [
+    {
+      "id": "USR001",
+      "username": "prin",
+      "passwordHash": "GENERATE_BCRYPT_HASH",
+      "role": "owner",
+      "status": "active",
+      "createdAt": "2026-12-12T10:00:00.000Z",
+      "expiresAt": "2029-09-07T10:00:00.000Z"
+    }
+  ]
+}
