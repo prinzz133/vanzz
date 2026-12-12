@@ -8,7 +8,7 @@
     },
     {
       "username": "yes",
-      "passwordHash": "scrypt$e788c95056fb8040d456aff1be05ed62$2c5a7198e1d33a7e1da62015b9a57b2520e385c2a9f5f506473b837871179cd46cd0daeb7e6681da548c944b6999442962c03cdd83e3090e790d29e13d3ed614",
+      "passwordHash": "scrypt$cff56ead040aa5433f073b4f2dce92a1$409d8ecc5a653273249853ae747ad6742372d1ab66fc73d651fe302259d23ac1a9156be52ba4fd8ed71fd7e1b8cad95802179f64a4ac0cea025f1fba9c76feb8",
       "expiredDate": "2029-09-07",
       "role": "member",
       "parent": "1"
