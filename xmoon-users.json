@@ -7,13 +7,6 @@
       "expiredDate": "2027-03-22"
     },
     {
-      "username": "yes",
-      "passwordHash": "scrypt$cff56ead040aa5433f073b4f2dce92a1$409d8ecc5a653273249853ae747ad6742372d1ab66fc73d651fe302259d23ac1a9156be52ba4fd8ed71fd7e1b8cad95802179f64a4ac0cea025f1fba9c76feb8",
-      "expiredDate": "2029-09-07",
-      "role": "member",
-      "parent": "1"
-    },
-    {
       "username": "tes",
       "passwordHash": "scrypt$5de7c9fc00818ab8a9ebd1dce2a72fd1$0b46fd7953527fd5fa75a8a4916dfdbbf15cfde26d24259b5326d3259a2891ad7d124dcab006ab0f937812d6d9159f273f8a41485909d2efe670e9dac428ba9b",
       "expiredDate": "2054-04-29",
