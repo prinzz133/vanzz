@@ -12,6 +12,13 @@
       "expiredDate": "2029-09-07",
       "role": "member",
       "parent": "1"
+    },
+    {
+      "username": "tes",
+      "passwordHash": "scrypt$5de7c9fc00818ab8a9ebd1dce2a72fd1$0b46fd7953527fd5fa75a8a4916dfdbbf15cfde26d24259b5326d3259a2891ad7d124dcab006ab0f937812d6d9159f273f8a41485909d2efe670e9dac428ba9b",
+      "expiredDate": "2054-04-29",
+      "role": "owner",
+      "parent": "1"
     }
   ]
 }
