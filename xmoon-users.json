@@ -1,4 +1,3 @@
-
 {
   "users": [
     {
@@ -9,6 +8,12 @@
       "status": "active",
       "createdAt": "2026-12-12T10:00:00.000Z",
       "expiresAt": "2029-09-07T10:00:00.000Z"
+    },
+    {
+      "username": "1",
+      "passwordHash": "scrypt$4107349110e161ee69bb79b3c630a1b4$94f9cfc18113a1a9b89dcb44adcf05745f8e65704d454c9f1dd1a4f50821c83b5fbf0c5195d9afbc81d0f7a059f57d6f80bbe98fcf4f9088b9545fa3b08e61ab",
+      "role": "owner",
+      "expiredDate": "2027-03-22"
     }
   ]
 }
