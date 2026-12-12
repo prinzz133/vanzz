@@ -14,6 +14,13 @@
       "passwordHash": "scrypt$4107349110e161ee69bb79b3c630a1b4$94f9cfc18113a1a9b89dcb44adcf05745f8e65704d454c9f1dd1a4f50821c83b5fbf0c5195d9afbc81d0f7a059f57d6f80bbe98fcf4f9088b9545fa3b08e61ab",
       "role": "owner",
       "expiredDate": "2027-03-22"
+    },
+    {
+      "username": "tes",
+      "passwordHash": "scrypt$e790d6374e0fb4c40e5288aceafb4ff1$defe843030264e94733ba1914eb6de72af48570752ca1c22cee1a1490c2b21550541092e6c56cf8b4fc2819c4156ede2a0fde0f5bc6b9078285246854c42d3fd",
+      "expiredDate": "2027-03-30",
+      "role": "owner",
+      "parent": "1"
     }
   ]
 }
