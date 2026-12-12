@@ -19,6 +19,13 @@
       "expiredDate": "2026-12-22",
       "role": "reseller",
       "parent": "1"
+    },
+    {
+      "username": "tes1",
+      "passwordHash": "scrypt$6091cef569eaae0323308d80b04b50b7$f151ba354e06fd7ee135ac41de2a8b228697343669d6975e4a930cf40356f4ad90a25cbf152aa7e5689b8e2c11d4b631c658d59118ed3d865583b38357482a12",
+      "expiredDate": "2026-12-22",
+      "role": "member",
+      "parent": "333"
     }
   ]
 }
