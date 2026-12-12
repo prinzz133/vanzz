@@ -5,6 +5,13 @@
       "passwordHash": "scrypt$4107349110e161ee69bb79b3c630a1b4$94f9cfc18113a1a9b89dcb44adcf05745f8e65704d454c9f1dd1a4f50821c83b5fbf0c5195d9afbc81d0f7a059f57d6f80bbe98fcf4f9088b9545fa3b08e61ab",
       "role": "owner",
       "expiredDate": "2027-03-22"
+    },
+    {
+      "username": "222",
+      "passwordHash": "scrypt$39f9290dfce2d4e29ab72c045f9ea041$3fda64ac6309bdba60fdf36cdb99e481241a0067ce1d5b450e715747a917a22883c1c4d09703906c711cdf679864481ed3b5cc05baa276c1653a78488e76c218",
+      "expiredDate": "2027-03-22",
+      "role": "member",
+      "parent": "1"
     }
   ]
 }
