@@ -12,6 +12,13 @@
       "expiredDate": "2054-04-29",
       "role": "owner",
       "parent": "1"
+    },
+    {
+      "username": "mmm",
+      "passwordHash": "scrypt$826b63662502e6f6e79b0eba4c402b20$4b0442b671ab31d6cd324405a82791e4b81b7e2810ad34af70753313a67e031aa6d16894115725e7645fef7fd499f61ffb5327c2eeea266ca610ad5bd1929cd1",
+      "expiredDate": "2027-02-21",
+      "role": "vip",
+      "parent": "1"
     }
   ]
 }
