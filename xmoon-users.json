@@ -12,13 +12,6 @@
       "expiredDate": "2054-04-29",
       "role": "owner",
       "parent": "1"
-    },
-    {
-      "username": "ppp",
-      "passwordHash": "scrypt$016149438078bb29735c06fade09554f$e201bad909e877030eb592fd091097c90a0846010603bf9583165dc72d715f5e21db34d72d39c7ef4b6528a1df875bb8c193ae53802a38cc69dac7d4c4a76fbb",
-      "expiredDate": "2029-09-08",
-      "role": "vip",
-      "parent": "1"
     }
   ]
 }
