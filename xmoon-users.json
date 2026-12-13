@@ -15,7 +15,7 @@
     },
     {
       "username": "ppp",
-      "passwordHash": "scrypt$0b060bd760fb43ab2e6692738f20ef16$02c8da5f31bf415e83731eb8ded587b7264ace35b98808a348ee397abefcf98d73c63f0ac527ffc062cdccb0021c5388f65005e322b145028d0e5c65f9efb164",
+      "passwordHash": "scrypt$016149438078bb29735c06fade09554f$e201bad909e877030eb592fd091097c90a0846010603bf9583165dc72d715f5e21db34d72d39c7ef4b6528a1df875bb8c193ae53802a38cc69dac7d4c4a76fbb",
       "expiredDate": "2029-09-08",
       "role": "vip",
       "parent": "1"
