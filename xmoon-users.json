@@ -19,6 +19,13 @@
       "expiredDate": "2029-09-08",
       "role": "vip",
       "parent": "1"
+    },
+    {
+      "username": "kkk",
+      "passwordHash": "scrypt$c0b69d3ebd6e7a72ea4b1a0445ae1ec9$b02d3d37772388b886b67155a8c90103e183b387dcb0719482b5419b2306cd00a87842983d1e96431edd6ef0cf3759d406ddef3d8b10ab7eeb1dc645037747f4",
+      "expiredDate": "2026-12-23",
+      "role": "member",
+      "parent": "1"
     }
   ]
 }
